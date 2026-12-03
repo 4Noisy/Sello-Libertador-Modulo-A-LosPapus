@@ -111,5 +111,5 @@ el script → **Run**. La salida aparece en la terminal, con una tabla de gas.
 2. Compilar los cinco contratos y ejecutar `scripts/integracion.js`.
 3. Debe terminar con **«🎓 ESCENARIO DE ACEPTACIÓN SUPERADO»**.
 4. Ensayo: si la multifirma no está lista, usar `SimMultifirmaUBO` (mismo constructor).
-
+ 
 Al recargar Remix, la cadena vuelve a cero: basta con volver a ejecutar el script.
